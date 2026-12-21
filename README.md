@@ -37,8 +37,21 @@ La tabla `workshops` es de lectura pública solo para talleres activos. `quote_r
 | `RESEND_API_KEY` | Envío de la notificación interna |
 | `RESEND_FROM_EMAIL` | Remitente, por ejemplo `Enlace Escolar <no-reply@enlaceescolar.cl>` |
 | `RESEND_NOTIFY_EMAIL` | Destinatario de la notificación. Por defecto `jdiaz@dreamco.cl` |
+| `NEXT_PUBLIC_GA_MEASUREMENT_ID` | ID de medición de Google Analytics 4. Si no está definido, el sitio usa `G-89QHHY4JCW` |
 
 Cada solicitud válida se guarda en `quote_requests` y se notifica por correo. Si el aviso no sale, la solicitud igual queda registrada.
+
+## Google Analytics 4
+
+El sitio carga GA4 directo, sin Google Tag Manager, con el ID `G-89QHHY4JCW`. Hoy no hay banner de cookies, así que Consent Mode queda preparado en `src/lib/analytics.ts` y la medición está activa.
+
+Para activar un banner más adelante:
+
+1. Cambie `CONSENT_BANNER_ENABLED` a `true` en `src/lib/analytics.ts`. Eso deja `analytics_storage`, `ad_storage`, `ad_user_data` y `ad_personalization` en `denied` hasta que exista consentimiento.
+2. Muestre un banner y llame `updateAnalyticsConsent(true)` solo cuando la persona acepte, o `updateAnalyticsConsent(false)` si rechaza.
+3. No active cookies de analítica antes de esa aceptación.
+
+Para validar, abra GA4 en Tiempo real o DebugView y visite `/`, `/talleres-para-docentes`, `/talleres-para-apoderados` y `/talleres-para-estudiantes`.
 
 ## Despliegue en Vercel
 
