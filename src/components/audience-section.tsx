@@ -8,21 +8,21 @@ const AUDIENCES = [
     href: "/talleres-para-docentes",
     icon: GraduationCap,
     description:
-      "Enfoque práctico en actualización normativa (Ley N° 21.809, Aula Segura, Ley TEA, Ley Karin), mediación y gestión de aula para fortalecer el trabajo diario del equipo educativo.",
+      "Talleres presenciales docentes de convivencia escolar, con actualización normativa (Ley N° 21.809, Aula Segura, Ley TEA, Ley Karin), mediación y gestión de aula.",
   },
   {
     title: "Talleres para Apoderados",
     href: "/talleres-para-apoderados",
     icon: Users,
     description:
-      "Espacios de formación y prevención pensados para familias y Centros de Padres (CPA), abordando uso responsable de tecnologías, prevención de riesgos y crianza respetuosa.",
+      "Talleres para apoderados y centro de padres (CPA): prevención, uso responsable de tecnologías, normas del colegio y crianza respetuosa.",
   },
   {
     title: "Talleres para Estudiantes",
     href: "/talleres-para-estudiantes",
     icon: HeartHandshake,
     description:
-      "Jornadas participativas orientadas al buen trato, relaciones saludables, prevención de violencia escolar, autocuidado digital y proyecto de vida.",
+      "Talleres para estudiantes de prevención de violencia escolar: buen trato, relaciones saludables, autocuidado digital y proyecto de vida.",
   },
 ] as const;
 
@@ -37,6 +37,10 @@ export function AudienceSection() {
           <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2A44] sm:text-4xl">
             Talleres que dejan capacidades instaladas
           </h2>
+          <p className="mt-4 text-[15px] leading-7 text-[#1E293B]/80">
+            Talleres socioeducativos para colegios en Chile, orientados al
+            cumplimiento normativo Ley 21.809 y a una mejor convivencia escolar.
+          </p>
         </div>
         <div className="mt-12 grid gap-6 md:grid-cols-3">
           {AUDIENCES.map((audience) => {

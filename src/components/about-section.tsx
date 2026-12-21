@@ -11,15 +11,15 @@ const CERTIFICATIONS = [
 const LOGOS = [
   {
     src: "/logos/supereduc.png",
-    alt: "Superintendencia de Educación Escolar, Gobierno de Chile",
+    alt: "Logo de la Superintendencia de Educación, Gobierno de Chile",
   },
   {
     src: "/logos/agencia.png",
-    alt: "Agencia de Calidad de la Educación, Gobierno de Chile",
+    alt: "Logo de la Agencia de Calidad de la Educación, Gobierno de Chile",
   },
   {
     src: "/logos/unicef-agora.png",
-    alt: "UNICEF Agora, Your Learning Hub",
+    alt: "Logo de UNICEF Agora, plataforma de aprendizaje",
   },
 ] as const;
 

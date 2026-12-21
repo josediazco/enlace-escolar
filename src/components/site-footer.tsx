@@ -18,8 +18,8 @@ export function SiteFooter() {
             <h2 className="text-lg font-semibold">Enlace Escolar</h2>
           </div>
           <p className="mt-4 max-w-sm text-sm leading-6 text-white/75">
-            Talleres Socioeducativos para el cumplimiento normativo y una mejor
-            convivencia escolar.
+            Talleres socioeducativos para colegios en Chile, con cumplimiento
+            normativo y una mejor convivencia escolar.
           </p>
         </div>
         <div>

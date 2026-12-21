@@ -14,6 +14,7 @@ export function AccreditationMark({
         alt={alt}
         width={500}
         height={500}
+        sizes="(max-width: 640px) 144px, 160px"
         className="size-36 object-contain sm:size-40"
       />
     </figure>
