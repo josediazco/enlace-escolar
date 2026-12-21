@@ -48,7 +48,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <p className="mx-auto max-w-6xl px-4 py-5 text-sm text-white/65 sm:px-6">
+        <p className="mx-auto max-w-6xl px-4 py-5 text-center text-sm text-white/65 sm:px-6">
           Enlace Escolar© <CopyrightYear /> - Todos los derechos reservados. Un
           producto de DreamCo SpA.
         </p>
