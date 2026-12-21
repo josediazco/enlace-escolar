@@ -10,22 +10,25 @@ const CERTIFICATIONS = [
 
 const LOGOS = [
   {
-    src: "/logos/supereduc.svg",
-    alt: "SUPEREDUC",
-    mark: "SUPEREDUC",
+    src: "/logos/supereduc.png",
+    alt: "Superintendencia de Educación Escolar, Gobierno de Chile",
+    width: 500,
+    height: 254,
     caption: "Superintendencia de Educación",
   },
   {
-    src: "/logos/agencia-calidad.svg",
-    alt: "Agencia de Calidad de la Educación",
-    mark: "Agencia",
+    src: "/logos/agencia.png",
+    alt: "Agencia de Calidad de la Educación, Gobierno de Chile",
+    width: 500,
+    height: 254,
     caption: "Agencia de Calidad de la Educación",
   },
   {
-    src: "/logos/unicef-agora.svg",
-    alt: "UNICEF Agora",
-    mark: "UNICEF Agora",
-    caption: "Derechos de la infancia",
+    src: "/logos/unicef-agora.png",
+    alt: "UNICEF Agora, Your Learning Hub",
+    width: 500,
+    height: 452,
+    caption: "UNICEF Agora - Salvaguardia e Inclusión",
   },
 ] as const;
 
@@ -69,13 +72,14 @@ export function AboutSection() {
               </li>
             ))}
           </ul>
-          <div className="mt-8 grid gap-4 sm:grid-cols-3">
+          <div className="mt-8 grid gap-6 md:grid-cols-3">
             {LOGOS.map((logo) => (
               <AccreditationMark
                 key={logo.src}
                 src={logo.src}
                 alt={logo.alt}
-                mark={logo.mark}
+                width={logo.width}
+                height={logo.height}
                 caption={logo.caption}
               />
             ))}
