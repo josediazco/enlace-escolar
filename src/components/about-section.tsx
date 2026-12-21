@@ -39,7 +39,7 @@ export function AboutSection() {
           <p className="mt-4 max-w-4xl text-[15px] leading-7 text-[#1E293B]/85">
             Nuestros profesionales de{" "}
             <strong className="font-bold">Trabajo Social</strong> se encuentran
-            acreditados en las siguientes áreas:
+            certificados en las siguientes áreas:
             <br />
             <br />
             ✅ Gestión Colaborativa de Conflictos - SUPEREDUC
