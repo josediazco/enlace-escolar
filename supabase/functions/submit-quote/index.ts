@@ -50,7 +50,14 @@ Deno.serve(async (req) => {
     name.length < 2 ||
     school.length < 2 ||
     !email.includes("@") ||
-    (role !== "Docente" && role !== "Apoderado") ||
+    ![
+      "Encargado/a de Convivencia",
+      "Directivo / Orientación",
+      "Centro de Padres (CPA)",
+      "Docente",
+      "Apoderado",
+      "Otro",
+    ].includes(role) ||
     !CATEGORIES.includes(workshopCategory) ||
     selected.length < 1 ||
     !consent

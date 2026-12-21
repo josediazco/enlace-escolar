@@ -1,8 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 72" role="img" aria-labelledby="supereduc-title">
   <title id="supereduc-title">SUPEREDUC</title>
-  <rect width="280" height="72" rx="12" fill="#F8FAFC"/>
-  <rect x="16" y="18" width="36" height="36" rx="8" fill="#0F2A44"/>
-  <path d="M25 36.5 32 43.5 43 28.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="64" y="34" fill="#0F2A44" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">SUPEREDUC</text>
-  <text x="64" y="52" fill="#64748B" font-family="Arial, Helvetica, sans-serif" font-size="11">Superintendencia de Educación</text>
+  <text x="140" y="32" text-anchor="middle" fill="#0F2A44" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" letter-spacing="2.4">SUPEREDUC</text>
+  <text x="140" y="52" text-anchor="middle" fill="#64748B" font-family="Arial, Helvetica, sans-serif" font-size="11">Superintendencia de Educación</text>
 </svg>
