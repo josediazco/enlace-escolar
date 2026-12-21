@@ -36,12 +36,18 @@ export function AboutSection() {
           <h3 className="text-2xl font-semibold text-[#0F2A44]">
             Equipo Relator
           </h3>
-          <p className="mt-4 max-w-4xl whitespace-pre-line text-[15px] leading-7 text-[#1E293B]/85">
-            {`Nuestros profesionales de Trabajo Social se encuentran acreditados en las siguientes áreas:
-
-✅ Gestión Colaborativa de Conflictos - SUPEREDUC
-✅ Ley 21.809 sobre Convivencia, Buen Trato y Bienestar de las Comunidades Educativas - Agencia de Calidad de la Educación
-✅ Derechos de la Infancia e Inclusión - UNICEF Agora`}
+          <p className="mt-4 max-w-4xl text-[15px] leading-7 text-[#1E293B]/85">
+            Nuestros profesionales de{" "}
+            <strong className="font-bold">Trabajo Social</strong> se encuentran
+            acreditados en las siguientes áreas:
+            <br />
+            <br />
+            ✅ Gestión Colaborativa de Conflictos - SUPEREDUC
+            <br />
+            ✅ Ley 21.809 sobre Convivencia, Buen Trato y Bienestar de las
+            Comunidades Educativas - Agencia de Calidad de la Educación
+            <br />
+            ✅ Derechos de la Infancia e Inclusión - UNICEF Agora
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
             {LOGOS.map((logo) => (
