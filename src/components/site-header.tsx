@@ -22,7 +22,17 @@ export function SiteHeader() {
         <Link
           href="/#inicio"
           className="flex items-center gap-2.5 text-white"
-          onClick={() => setOpen(false)}
+          onClick={(event) => {
+            setOpen(false);
+            if (window.location.pathname !== "/") return;
+            const start = document.getElementById("inicio");
+            if (!start) return;
+            event.preventDefault();
+            start.scrollIntoView({ behavior: "smooth", block: "start" });
+            if (window.location.hash !== "#inicio") {
+              window.history.pushState(null, "", "/#inicio");
+            }
+          }}
         >
           <BrandMark className="size-9" />
           <span className="text-base font-semibold tracking-tight sm:text-lg">
