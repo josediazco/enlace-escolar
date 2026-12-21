@@ -1,6 +1,15 @@
 import { z } from "zod";
 import { WORKSHOP_CATEGORIES } from "@/data/workshops-catalog";
 
+export const QUOTE_ROLES = [
+  "Encargado/a de Convivencia",
+  "Directivo / Orientación",
+  "Centro de Padres (CPA)",
+  "Docente",
+  "Apoderado",
+  "Otro",
+] as const;
+
 export const quoteRequestSchema = z.object({
   name: z
     .string()
@@ -17,8 +26,8 @@ export const quoteRequestSchema = z.object({
     .trim()
     .email("Ingrese un email de contacto válido.")
     .max(160, "El email es demasiado largo."),
-  role: z.enum(["Docente", "Apoderado"], {
-    error: "Seleccione si es docente o apoderado.",
+  role: z.enum(QUOTE_ROLES, {
+    error: "Seleccione su perfil.",
   }),
   workshop_category: z.enum(WORKSHOP_CATEGORIES, {
     error: "Seleccione una categoría de talleres.",

@@ -6,8 +6,7 @@ const NAV_ITEMS = [
   { href: "/#inicio", label: "Inicio" },
   { href: "/#nosotros", label: "Nosotros" },
   { href: "/#talleres", label: "Talleres" },
-  { href: "/noticias", label: "Noticias" },
-  { href: "/#contacto", label: "Contacto" },
+  { href: "/#cotizar", label: "Contacto" },
 ] as const;
 
 export function SiteFooter() {

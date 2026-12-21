@@ -22,9 +22,7 @@ import {
   type WorkshopCategory,
 } from "@/data/workshops-catalog";
 import { getSupabaseBrowserClient } from "@/lib/supabase/browser";
-import { quoteRequestSchema } from "@/lib/quote-schema";
-
-const ROLES = ["Docente", "Apoderado"] as const;
+import { QUOTE_ROLES, quoteRequestSchema } from "@/lib/quote-schema";
 
 type FormState = {
   name: string;
@@ -293,7 +291,7 @@ export function QuoteForm() {
               <SelectValue placeholder="Seleccione una opción" />
             </SelectTrigger>
             <SelectContent align="start" alignItemWithTrigger={false}>
-              {ROLES.map((role) => (
+              {QUOTE_ROLES.map((role) => (
                 <SelectItem key={role} value={role}>
                   {role}
                 </SelectItem>

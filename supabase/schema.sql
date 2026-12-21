@@ -26,7 +26,14 @@ create table if not exists public.quote_requests (
   name text not null,
   school text not null,
   email text not null,
-  role text check (role in ('Docente', 'Apoderado')),
+  role text check (role in (
+    'Encargado/a de Convivencia',
+    'Directivo / Orientación',
+    'Centro de Padres (CPA)',
+    'Docente',
+    'Apoderado',
+    'Otro'
+  )),
   workshop_category text not null,
   selected_workshops text[] not null,
   consent_accepted boolean not null default true,
@@ -57,6 +64,19 @@ create policy "Public can read active workshops"
 
 -- quote_requests: sin políticas públicas.
 -- Solo el backend, con service_role, inserta y lee solicitudes.
+--
+-- Si la tabla ya existe con el CHECK anterior, actualizar el rol sin borrar datos:
+-- alter table public.quote_requests drop constraint if exists quote_requests_role_check;
+-- alter table public.quote_requests
+--   add constraint quote_requests_role_check
+--   check (role in (
+--     'Encargado/a de Convivencia',
+--     'Directivo / Orientación',
+--     'Centro de Padres (CPA)',
+--     'Docente',
+--     'Apoderado',
+--     'Otro'
+--   ));
 
 insert into public.workshops (category, title, display_order) values
   ('Talleres para Docentes', 'Difusión de actualización Reglamento Interno y Manual de Convivencia Educativa', 1),
