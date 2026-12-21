@@ -103,7 +103,8 @@ export function DeliverablesSection() {
           </p>
           <p className="mt-3 text-[15px] leading-7 text-[#1E293B]/85">
             Por eso nuestro servicio incluye la entrega de una carpeta (física y
-            digital) con evidencia por cada actividad realizada.
+            digital) con evidencia por cada actividad realizada: un dossier de
+            evidencia SUPEREDUC listo para fiscalización.
           </p>
           <p className="mt-6 inline-flex rounded-xl bg-[#0F2A44] px-4 py-2 text-sm font-semibold text-white">
             Dossier de Evidencia listo para SUPEREDUC
