@@ -37,7 +37,7 @@ export function DeliverablesSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="max-w-3xl">
           <p className="text-sm font-semibold tracking-[0.16em] text-[#1E6F6D] uppercase">
-            Respaldo para fiscalización
+            Respaldo ante fiscalización
           </p>
           <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2A44] sm:text-4xl">
             Entregables que incluye nuestro servicio
