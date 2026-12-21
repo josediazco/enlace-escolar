@@ -18,7 +18,7 @@ export function HeroSection() {
       <div className="absolute inset-0 bg-gradient-to-r from-[#0F2A44]/92 via-[#0F2A44]/78 to-[#0F2A44]/55" />
       <div className="relative mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 py-20 sm:px-6 lg:py-28">
         <p className="text-xs font-medium tracking-[0.14em] text-[#9ED9D4] uppercase sm:text-sm sm:tracking-[0.18em]">
-          Consultora institucional · Santiago
+          Consultora educacional · Santiago
         </p>
         <h1 className="max-w-3xl text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl">
           Talleres Socioeducativos
