@@ -21,11 +21,11 @@ export function SiteFooter() {
           </div>
           <p className="mt-4 max-w-sm text-sm leading-6 text-white/75">
             Talleres Socioeducativos para el cumplimiento normativo y una mejor
-            convivencia escolar
+            convivencia escolar.
           </p>
         </div>
         <div>
-          <h2 className="text-lg font-semibold">Acreditaciones</h2>
+          <h2 className="text-lg font-semibold">Certificaciones</h2>
           <ul className="mt-4 space-y-2 text-sm text-white/75">
             <li>Superintendencia de Educación</li>
             <li>Agencia de Calidad de la Educación</li>
