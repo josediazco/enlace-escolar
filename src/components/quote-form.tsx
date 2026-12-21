@@ -22,6 +22,7 @@ import {
   type WorkshopCategory,
 } from "@/data/workshops-catalog";
 import { getSupabaseBrowserClient } from "@/lib/supabase/browser";
+import { trackQuoteSubmitSuccess } from "@/lib/analytics";
 import { QUOTE_ROLES, quoteRequestSchema } from "@/lib/quote-schema";
 
 type FormState = {
@@ -227,6 +228,10 @@ export function QuoteForm({
         return;
       }
 
+      trackQuoteSubmitSuccess(
+        parsed.data.workshop_category,
+        parsed.data.selected_workshops.length,
+      );
       setDemoMode(Boolean(payload.demo));
       setSubmitted(true);
     } catch {

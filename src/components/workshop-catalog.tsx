@@ -2,7 +2,9 @@
 
 import { useState } from "react";
 import { Layers, MapPin } from "lucide-react";
+import { CatalogViewTracker } from "@/components/analytics-events";
 import { QuoteSection } from "@/components/quote-form";
+import { trackQuoteClick } from "@/lib/analytics";
 import type { WorkshopCategory } from "@/data/workshops-catalog";
 import type { CatalogWorkshop } from "@/lib/workshops";
 
@@ -29,6 +31,7 @@ export function WorkshopCatalog({
 
   return (
     <>
+      <CatalogViewTracker category={category} />
       <section className="bg-[#F8FAFC] py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <h2 className="text-3xl font-semibold tracking-tight text-[#0F2A44] sm:text-4xl">
@@ -78,7 +81,10 @@ export function WorkshopCatalog({
                   </div>
                   <button
                     type="button"
-                    onClick={() => quoteWorkshop(workshop.title)}
+                    onClick={() => {
+                      trackQuoteClick("ficha_taller");
+                      quoteWorkshop(workshop.title);
+                    }}
                     className="mt-6 inline-flex h-11 items-center justify-center rounded-xl bg-[#1E6F6D] px-4 text-sm font-medium text-white transition hover:bg-[#185c5a]"
                   >
                     Generar cotización
