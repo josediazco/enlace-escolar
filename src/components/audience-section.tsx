@@ -1,21 +1,25 @@
-import { GraduationCap, Users, HeartHandshake } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, GraduationCap, Users, HeartHandshake } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 const AUDIENCES = [
   {
     title: "Talleres para Docentes",
+    href: "/talleres-para-docentes",
     icon: GraduationCap,
     description:
       "Enfoque práctico en actualización normativa (Ley N° 21.809, Aula Segura, Ley TEA, Ley Karin), mediación y gestión de aula para fortalecer el trabajo diario del equipo educativo.",
   },
   {
     title: "Talleres para Apoderados",
+    href: "/talleres-para-apoderados",
     icon: Users,
     description:
       "Espacios de formación y prevención pensados para familias y Centros de Padres (CPA), abordando uso responsable de tecnologías, prevención de riesgos y crianza respetuosa.",
   },
   {
     title: "Talleres para Estudiantes",
+    href: "/talleres-para-estudiantes",
     icon: HeartHandshake,
     description:
       "Jornadas participativas orientadas al buen trato, relaciones saludables, prevención de violencia escolar, autocuidado digital y proyecto de vida.",
@@ -40,7 +44,7 @@ export function AudienceSection() {
             return (
               <Card
                 key={audience.title}
-                className="rounded-2xl border-0 bg-[#F8FAFC] py-6 shadow-sm ring-1 ring-[#0F2A44]/8"
+                className="flex h-full flex-col rounded-2xl border-0 bg-[#F8FAFC] py-6 shadow-sm ring-1 ring-[#0F2A44]/8"
               >
                 <CardHeader className="gap-4">
                   <div className="flex size-12 items-center justify-center rounded-xl bg-[#0F2A44] text-white">
@@ -50,10 +54,17 @@ export function AudienceSection() {
                     {audience.title}
                   </CardTitle>
                 </CardHeader>
-                <CardContent>
+                <CardContent className="flex flex-1 flex-col">
                   <p className="text-[15px] leading-7 text-[#1E293B]/80">
                     {audience.description}
                   </p>
+                  <Link
+                    href={audience.href}
+                    className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-[#1E6F6D] transition hover:text-[#185c5a]"
+                  >
+                    Más información
+                    <ArrowRight className="size-4" aria-hidden="true" />
+                  </Link>
                 </CardContent>
               </Card>
             );

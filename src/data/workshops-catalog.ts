@@ -12,6 +12,9 @@ export type Workshop = {
   title: string;
   is_active: boolean;
   display_order: number;
+  description?: string | null;
+  modality?: string | null;
+  methodology?: string | null;
 };
 
 const docentes = [

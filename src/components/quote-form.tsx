@@ -44,8 +44,19 @@ const INITIAL_STATE: FormState = {
   consent_accepted: false,
 };
 
-export function QuoteForm() {
-  const [form, setForm] = useState<FormState>(INITIAL_STATE);
+export function QuoteForm({
+  defaultCategory,
+  preselectedWorkshop,
+  preselectNonce = 0,
+}: {
+  defaultCategory?: WorkshopCategory;
+  preselectedWorkshop?: string;
+  preselectNonce?: number;
+}) {
+  const [form, setForm] = useState<FormState>({
+    ...INITIAL_STATE,
+    workshop_category: defaultCategory ?? "",
+  });
   const [workshops, setWorkshops] = useState<Workshop[]>([]);
   const [usingSampleData, setUsingSampleData] = useState(false);
   const [loadingWorkshops, setLoadingWorkshops] = useState(true);
@@ -109,6 +120,29 @@ export function QuoteForm() {
       cancelled = true;
     };
   }, []);
+
+  useEffect(() => {
+    if (!defaultCategory || !preselectedWorkshop) return;
+    setForm((current) => {
+      const sameCategory = current.workshop_category === defaultCategory;
+      const alreadySelected =
+        sameCategory && current.selected_workshops.includes(preselectedWorkshop);
+      if (alreadySelected) return current;
+      return {
+        ...current,
+        workshop_category: defaultCategory,
+        selected_workshops: sameCategory
+          ? [...current.selected_workshops, preselectedWorkshop]
+          : [preselectedWorkshop],
+      };
+    });
+    setFieldErrors((current) => {
+      const next = { ...current };
+      delete next.workshop_category;
+      delete next.selected_workshops;
+      return next;
+    });
+  }, [defaultCategory, preselectedWorkshop, preselectNonce]);
 
   const visibleWorkshops = useMemo(() => {
     if (!isWorkshopCategory(form.workshop_category)) return [];
@@ -442,7 +476,15 @@ function Field({
   );
 }
 
-export function QuoteSection() {
+export function QuoteSection({
+  defaultCategory,
+  preselectedWorkshop,
+  preselectNonce,
+}: {
+  defaultCategory?: WorkshopCategory;
+  preselectedWorkshop?: string;
+  preselectNonce?: number;
+} = {}) {
   return (
     <section
       id="cotizar"
@@ -460,7 +502,11 @@ export function QuoteSection() {
           seleccionados para su comunidad educativa.
         </p>
         <div className="mt-8">
-          <QuoteForm />
+          <QuoteForm
+            defaultCategory={defaultCategory}
+            preselectedWorkshop={preselectedWorkshop}
+            preselectNonce={preselectNonce}
+          />
         </div>
       </div>
     </section>
