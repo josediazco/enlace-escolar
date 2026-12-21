@@ -1,13 +1,11 @@
+import Link from "next/link";
 import { ArrowRight, GraduationCap, Users, HeartHandshake } from "lucide-react";
-import { TrackedQuoteLink } from "@/components/analytics-events";
-import type { QuoteClickOrigin } from "@/lib/analytics";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 const AUDIENCES = [
   {
     title: "Talleres para Docentes",
     href: "/talleres-para-docentes",
-    origin: "card_docentes" as QuoteClickOrigin,
     icon: GraduationCap,
     description:
       "Talleres presenciales docentes de convivencia escolar, con actualización normativa (Ley N° 21.809, Aula Segura, Ley TEA, Ley Karin), mediación y gestión de aula.",
@@ -15,7 +13,6 @@ const AUDIENCES = [
   {
     title: "Talleres para Apoderados",
     href: "/talleres-para-apoderados",
-    origin: "card_apoderados" as QuoteClickOrigin,
     icon: Users,
     description:
       "Talleres para apoderados y centro de padres (CPA): prevención, uso responsable de tecnologías, normas del colegio y crianza respetuosa.",
@@ -23,7 +20,6 @@ const AUDIENCES = [
   {
     title: "Talleres para Estudiantes",
     href: "/talleres-para-estudiantes",
-    origin: "card_estudiantes" as QuoteClickOrigin,
     icon: HeartHandshake,
     description:
       "Talleres para estudiantes de prevención de violencia escolar: buen trato, relaciones saludables, autocuidado digital y proyecto de vida.",
@@ -66,14 +62,13 @@ export function AudienceSection() {
                   <p className="text-[15px] leading-7 text-[#1E293B]/80">
                     {audience.description}
                   </p>
-                  <TrackedQuoteLink
+                  <Link
                     href={audience.href}
-                    origin={audience.origin}
                     className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-[#1E6F6D] transition hover:text-[#185c5a]"
                   >
                     Más información
                     <ArrowRight className="size-4" aria-hidden="true" />
-                  </TrackedQuoteLink>
+                  </Link>
                 </CardContent>
               </Card>
             );
