@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
+import Script from "next/script";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import { JsonLd } from "@/components/json-ld";
+import { consentDefaultScript, GA_MEASUREMENT_ID } from "@/lib/analytics";
 import {
   HOME_DESCRIPTION,
   HOME_TITLE,
@@ -74,9 +77,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${plusJakarta.variable} h-full scroll-smooth antialiased`}
     >
       <body className="min-h-full bg-white font-sans text-[#1E293B]">
+        <Script
+          id="ga-consent-default"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{ __html: consentDefaultScript() }}
+        />
         <JsonLd data={organizationJsonLd} />
         {children}
       </body>
+      <GoogleAnalytics gaId={GA_MEASUREMENT_ID} />
     </html>
   );
 }

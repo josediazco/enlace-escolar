@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import { TrackedQuoteLink } from "@/components/analytics-events";
 
 export function HeroSection() {
   return (
@@ -27,12 +27,13 @@ export function HeroSection() {
           Cumplimiento normativo Ley 21.809 y mejor convivencia escolar
         </p>
         <div>
-          <Link
+          <TrackedQuoteLink
             href="/#cotizar"
+            origin="hero"
             className="inline-flex h-12 items-center rounded-xl bg-[#1E6F6D] px-6 text-base font-medium text-white shadow-lg shadow-black/20 transition hover:bg-[#185c5a]"
           >
             Generar cotización
-          </Link>
+          </TrackedQuoteLink>
         </div>
       </div>
     </section>
