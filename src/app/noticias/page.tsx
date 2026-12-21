@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Noticias | Enlace Escolar",
+export const metadata: Metadata = pageMetadata({
+  title: "Noticias de convivencia y talleres | Enlace Escolar",
   description:
-    "Novedades sobre convivencia escolar, normativa educacional y talleres socioeducativos de Enlace Escolar.",
-};
+    "Novedades de Enlace Escolar sobre convivencia escolar, el cumplimiento normativo Ley 21.809 y talleres socioeducativos para colegios en Chile.",
+  path: "/noticias",
+});
 
 const ARTICLES = [
   {
