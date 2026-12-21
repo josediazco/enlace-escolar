@@ -346,7 +346,7 @@ export function QuoteForm() {
               No hay talleres activos en esta categoría.
             </p>
           ) : (
-            <div className="mt-4 grid max-h-80 gap-2 overflow-y-auto rounded-xl bg-[#F8FAFC] p-3">
+            <div className="mt-4 grid gap-2 rounded-xl bg-[#F8FAFC] p-3">
               {visibleWorkshops.map((workshop) => {
                 const checked = form.selected_workshops.includes(workshop.title);
                 return (
