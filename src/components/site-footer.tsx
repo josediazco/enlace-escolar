@@ -2,11 +2,10 @@ import Link from "next/link";
 import { BrandMark } from "@/components/brand-mark";
 import { CopyrightYear } from "@/components/copyright-year";
 
-const NAV_ITEMS = [
-  { href: "/#inicio", label: "Inicio" },
-  { href: "/#nosotros", label: "Nosotros" },
-  { href: "/#talleres", label: "Talleres" },
-  { href: "/#cotizar", label: "Contacto" },
+const WORKSHOP_LINKS = [
+  { href: "/talleres-para-docentes", label: "Talleres para Docentes" },
+  { href: "/talleres-para-apoderados", label: "Talleres para Apoderados" },
+  { href: "/talleres-para-estudiantes", label: "Talleres para Estudiantes" },
 ] as const;
 
 export function SiteFooter() {
@@ -32,9 +31,9 @@ export function SiteFooter() {
           </ul>
         </div>
         <div>
-          <h2 className="text-lg font-semibold">Menú</h2>
-          <nav className="mt-4 flex flex-col gap-2" aria-label="Pie de página">
-            {NAV_ITEMS.map((item) => (
+          <h2 className="text-lg font-semibold">Talleres</h2>
+          <nav className="mt-4 flex flex-col gap-2" aria-label="Talleres">
+            {WORKSHOP_LINKS.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
