@@ -12,23 +12,14 @@ const LOGOS = [
   {
     src: "/logos/supereduc.png",
     alt: "Superintendencia de Educación Escolar, Gobierno de Chile",
-    width: 500,
-    height: 254,
-    caption: "Superintendencia de Educación",
   },
   {
     src: "/logos/agencia.png",
     alt: "Agencia de Calidad de la Educación, Gobierno de Chile",
-    width: 500,
-    height: 254,
-    caption: "Agencia de Calidad de la Educación",
   },
   {
     src: "/logos/unicef-agora.png",
     alt: "UNICEF Agora, Your Learning Hub",
-    width: 500,
-    height: 452,
-    caption: "UNICEF Agora - Salvaguardia e Inclusión",
   },
 ] as const;
 
@@ -74,14 +65,7 @@ export function AboutSection() {
           </ul>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             {LOGOS.map((logo) => (
-              <AccreditationMark
-                key={logo.src}
-                src={logo.src}
-                alt={logo.alt}
-                width={logo.width}
-                height={logo.height}
-                caption={logo.caption}
-              />
+              <AccreditationMark key={logo.src} src={logo.src} alt={logo.alt} />
             ))}
           </div>
         </div>
