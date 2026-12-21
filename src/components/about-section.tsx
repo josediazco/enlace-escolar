@@ -34,15 +34,15 @@ export function AboutSection() {
 
         <div className="mt-16 rounded-2xl bg-white p-6 shadow-sm ring-1 ring-[#0F2A44]/8 sm:p-10">
           <h3 className="text-2xl font-semibold text-[#0F2A44]">
-            Acreditaciones del Equipo Relator
+            Equipo Relator
           </h3>
           <p className="mt-4 max-w-4xl text-[15px] leading-7 text-[#1E293B]/85">
-            Nuestros profesionales de Trabajo Social se encuentran acreditados
-            por la Superintendencia de Educación en la Gestión Colaborativa de
-            Conflictos, la Agencia de Calidad en la Ley 21.809 sobre
-            Convivencia, Buen Trato y Bienestar de las Comunidades Educativas, y
-            por UNICEF Agora en Salvaguardia de la Niñez, Derechos de la
-            Infancia e Inclusión.
+            Nuestros profesionales de Trabajo Social cuentan con las siguientes
+            acreditaciones:se encuentran acreditados por la Superintendencia de
+            Educación en la Gestión Colaborativa de Conflictos, la Agencia de
+            Calidad en la Ley 21.809 sobre Convivencia, Buen Trato y Bienestar
+            de las Comunidades Educativas, y por UNICEF Agora en Salvaguardia de
+            la Niñez, Derechos de la Infancia e Inclusión.
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
             {LOGOS.map((logo) => (
