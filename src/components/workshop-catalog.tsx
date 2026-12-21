@@ -31,17 +31,20 @@ export function WorkshopCatalog({
     <>
       <section className="bg-[#F8FAFC] py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <h2 className="text-3xl font-semibold tracking-tight text-[#0F2A44] sm:text-4xl">
+            Catálogo de talleres disponibles
+          </h2>
           {error ? (
-            <p className="rounded-2xl bg-white px-5 py-4 text-sm leading-6 text-[#1E293B]/80 ring-1 ring-[#0F2A44]/8">
+            <p className="mt-8 rounded-2xl bg-white px-5 py-4 text-sm leading-6 text-[#1E293B]/80 ring-1 ring-[#0F2A44]/8">
               No pudimos cargar el catálogo de talleres. Intente nuevamente en
               unos minutos.
             </p>
           ) : workshops.length === 0 ? (
-            <p className="rounded-2xl bg-white px-5 py-4 text-sm leading-6 text-[#1E293B]/80 ring-1 ring-[#0F2A44]/8">
+            <p className="mt-8 rounded-2xl bg-white px-5 py-4 text-sm leading-6 text-[#1E293B]/80 ring-1 ring-[#0F2A44]/8">
               No hay talleres activos en esta categoría.
             </p>
           ) : (
-            <div className="grid gap-6 md:grid-cols-2">
+            <div className="mt-8 grid gap-6 md:grid-cols-2">
               {workshops.map((workshop) => (
                 <article
                   key={workshop.id}
