@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 72" role="img" aria-labelledby="unicef-title">
   <title id="unicef-title">UNICEF Agora</title>
-  <text x="140" y="32" text-anchor="middle" fill="#0F2A44" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="600" letter-spacing="1.6">UNICEF</text>
-  <text x="140" y="52" text-anchor="middle" fill="#64748B" font-family="Arial, Helvetica, sans-serif" font-size="11">UNICEF Agora</text>
+  <text x="140" y="32" text-anchor="middle" fill="#0F2A44" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="600" letter-spacing="0.8">UNICEF Agora</text>
+  <text x="140" y="52" text-anchor="middle" fill="#64748B" font-family="Arial, Helvetica, sans-serif" font-size="11">Derechos de la infancia</text>
 </svg>

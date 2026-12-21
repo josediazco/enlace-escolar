@@ -24,8 +24,8 @@ const LOGOS = [
   {
     src: "/logos/unicef-agora.svg",
     alt: "UNICEF Agora",
-    mark: "UNICEF",
-    caption: "UNICEF Agora",
+    mark: "UNICEF Agora",
+    caption: "Derechos de la infancia",
   },
 ] as const;
 
