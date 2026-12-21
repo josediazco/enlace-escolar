@@ -1,0 +1,35 @@
+name: Move uploaded images
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - hero-taller.jpg
+      - favicon.ico
+      - .github/workflows/move-images.yml
+
+permissions:
+  contents: write
+
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move images into the folders the site expects
+        run: |
+          mkdir -p public/images src/app
+          if [ -f hero-taller.jpg ]; then
+            git mv hero-taller.jpg public/images/hero-taller.jpg
+          fi
+          if [ -f favicon.ico ]; then
+            git mv favicon.ico src/app/favicon.ico
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Move uploaded images into place"
+          git push
