@@ -452,7 +452,7 @@ export function QuoteSection() {
     >
       <div id="contacto" className="mx-auto max-w-3xl scroll-mt-24 px-4 sm:px-6">
         <p className="text-sm font-semibold tracking-[0.16em] text-[#1E6F6D] uppercase">
-          Contacto institucional
+          Contacto
         </p>
         <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#0F2A44] sm:text-4xl">
           Generar Cotización
