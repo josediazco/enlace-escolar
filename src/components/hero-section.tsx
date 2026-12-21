@@ -9,7 +9,7 @@ export function HeroSection() {
     >
       <Image
         src="/images/hero-taller.jpg"
-        alt="Taller socioeducativo en un aula escolar"
+        alt="Taller socioeducativo presencial en un colegio de Chile"
         fill
         priority
         className="object-cover"
@@ -24,7 +24,7 @@ export function HeroSection() {
           Talleres Socioeducativos
         </h1>
         <p className="max-w-2xl text-lg text-white/90 sm:text-xl">
-          Cumplimiento normativo y mejor convivencia escolar
+          Cumplimiento normativo Ley 21.809 y mejor convivencia escolar
         </p>
         <div>
           <Link
